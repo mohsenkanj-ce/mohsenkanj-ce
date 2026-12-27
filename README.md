@@ -11,7 +11,6 @@ Computer Engineering student at **The City College of New York** (B.E. expected 
 | Project | Highlights |
 |---|---|
 | [1-to-8 CMOS Demultiplexer](https://github.com/mohsenkanj-ce/Computer-Engineering-Projects/tree/main/cmos-demultiplexer) | 48-transistor transmission-gate design, full custom layout, verified in IRSIM, LTspice and Keysight ADS |
-| [4-Bit CMOS Ripple-Carry Adder](https://github.com/mohsenkanj-ce/Computer-Engineering-Projects/tree/main/cmos-ripple-carry-adder) | Transistor-level mirror-adder design, full custom layout, DRC/NCC clean, 1.59 ns post-layout delay |
 | [Embedded Systems & FPGA Labs](https://github.com/mohsenkanj-ce/Computer-Engineering-Projects/tree/main/embedded-systems-labs) | PIC32 timers, interrupts and motor control; real-time FPGA comb filter matched to MATLAB within 1.3% |
 | [32-Bit MIPS CPU in VHDL](https://github.com/mohsenkanj-ce/Computer-Engineering-Projects/tree/main/mips-single-cycle-cpu) | Single-cycle datapath; I designed the 32-bit ALU and ALU control and integrated the CPU |
 | [Matrix Multiplication Optimization](https://github.com/mohsenkanj-ce/Computer-Engineering-Projects/tree/main/matrix-multiplication-optimization) | C++ with AVX2 SIMD: about 11× faster than the baseline |
